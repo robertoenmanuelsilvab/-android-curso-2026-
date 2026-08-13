@@ -11,7 +11,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TarjetaApp">
         <activity
-            android:name=".Practica10Activity"
+            android:name=".Practica11Activity"
             android:exported="true"
             android:theme="@style/Theme.TarjetaApp"
             android:windowSoftInputMode="adjustResize">
